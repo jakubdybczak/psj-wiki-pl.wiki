@@ -12,9 +12,10 @@ https://github.com/jakubdybczak/psj-hill-editor-docker/tree/master/examples/base
 Co prawda nie jest on pusty, ale zawsze można usunąć obiekty z pliku SVG.
 
 ### Dodawanie znaczników w edytorze Inkscape
+Edytor Inkscape pozwala na dodawanie znaczników XML. Aby włączyć taką opcję, należy wybrać opcję `Edycja > Edytor XML...`. Po prawej stronie wyświetli się edytor znaczników. Po wybraniu węzła można wpisać nazwę nowego atrybutu (np. `psjhill:type`) oraz wartość (np. `layer`)
 
 ### Warstwy
-W każdym edytorze graficznym występują warstwy. Nie inaczej jest w tym przypadku. Gra musi wiedzieć, które elementy wyświetlać za skoczkiem, a które przed skoczkiem. Aby stworzyć warstwę, należy jej dodać następujące parametry
+W każdym edytorze graficznym występują warstwy. Nie inaczej jest w tym przypadku. Gra musi wiedzieć, które elementy wyświetlać za skoczkiem, a które przed skoczkiem. Aby stworzyć warstwę, należy do węzła XML dodać następujące parametry. Najlepszym sposobem na zrobienie tego jest dodanie warstwy w Inkscape, nazwanie jej odpowiednio (np. `background`), wyszukanie jej w edytorze XML (węzeł z parametrem `inkscape:label="background") oraz dodanie następujących parametrów:
 ```
 psjhill:type="layer"
 psjhill:layer-type="<TYPE>"
