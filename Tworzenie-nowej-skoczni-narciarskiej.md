@@ -2,6 +2,7 @@
 
 Spis treści:
 * [[Przygotowanie środowiska]]
+* [[Podstawowe informacje]]
 * [[Struktura obiektów]]
 * [[Typy obiektów]]
 * [[Generowanie skoczni]]
