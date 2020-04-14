@@ -4,6 +4,6 @@ Spis treści:
 * [[Przygotowanie środowiska]]
 * [[Podstawowe informacje]]
 * [[Struktura obiektów gry w pliku SVG]]
-* [[Typy obiektów]]
+* [[Obiekty w pliku SVG]]
 * [[Generowanie skoczni]]
 * [[Tworzenie przykładowej skoczni]]
