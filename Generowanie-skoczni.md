@@ -1,0 +1,3 @@
+Gdy już masz gotową skocznię w formacie `hill.svg`, oraz skonfigurowałeś poprawnie `build.json` / `mode_xyz.json` i zrobiłeś ikonę `icon.png`, można przystąpić do budowania finalnego pliku skoczni. Aby to zrobić należy w sklonowanym repozytorium wrzucić te wszystkie pliki do folderu `hill` oraz uruchomić skrypt `./build.sh` z głownego katalogu repozytorium. Podczas budowania mogą wyskoczyć błędy - jak nie orientujecie się co je powoduje - możecie napisać maila na cyfrogen@gmail.com (mile widziane także wysłanie samych plików skoczni, łatwiej będzie mi ocenić, co generuje błąd). 
+
+Wynikowa skocznia (o ile nie ma żadnych błędów) powinna pojawić się w folderze `output` pod nazwą `output.psj`. Ten plik można już wgrać jako skocznia z poziomu gry. 
