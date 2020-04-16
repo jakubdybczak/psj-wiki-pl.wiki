@@ -75,3 +75,23 @@ psjhill:shape-cut-enabled="true|false" // czy włączyć opcję przycinania kszt
 psjhill:shape-cut-grid-size="5" // jak gęsta jest siatka dla przycinania kształtów
 ```
 
+### Textura
+Obiekt tekstury - czyli obrazek, który zostanie wyeksportowany i można go używać w obiektach typu "Sprite".
+```
+psjhill:type="texture"
+psjhill:id="texture1"
+psjhill:texture-multiplier="100.0" // decyduje o rozdzielczości eksportowanego obrazka. W tym przypadku jest to rozmiar obiektu w svg (w milimetrach) * 100. Np. jeśli obiekt miał rozmiar 10x10mm to wynikowy obrazek będzie miał 1000x1000px.
+```
+
+### Sprite
+Obiekt sprite - obiekt wykorzystujący zdefiniowaną teksturę. Skopiuj zdefiniowany wcześniej obiekt tekstury i nadaj mu takie parametry. (To nie musi być skopiowany obiekt tekstury, to może być zwykły prostokąt. Tekstura zostanie rozciągnięta do prostokątu).
+```
+psjhill:type="sprite"
+psjhill:texture-id="texture1" // id textury zdefiniowanej wcześniej
+psjhill:visibility-if="DAY|NIGHT|ALWAYS" 
+```
+
+Można dodać też dodatkowe parametry:
+```
+psjhill:visibility-if-modes="DAY|NIGHT|ALWAYS" // widoczność tylko przy wybranej pogodzie
+```
